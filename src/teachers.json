@@ -1,0 +1,6 @@
+{
+  "teachers": [
+    {"username": "mrs.smith", "password": "chess-master-1"},
+    {"username": "mr.jones", "password": "gym-hero-2"}
+  ]
+}

@@ -198,3 +198,54 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+/* Admin mode */
+header {
+  position: relative;
+}
+
+#user-menu {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+}
+
+#user-icon {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+#user-dropdown {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  background: white;
+  color: #333;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  min-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 10;
+}
+
+#user-dropdown.hidden,
+#user-dropdown .hidden,
+#signup-container.hidden,
+#login-error.hidden {
+  display: none;
+}
+
+#login-dialog {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 20px;
+}
+
+#login-error {
+  color: #c62828;
+}
